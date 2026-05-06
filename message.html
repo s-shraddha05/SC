@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Over and Out Event</title>
+</head>
+<body>
+
+<button 
+    onmouseover="showMessage()" 
+    onmouseout="hideMessage()">
+    click me <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        
+    </body>
+    </html>
+</button>
+
+<p id="msg"></p>
+
+<script>
+    function showMessage() {
+        document.getElementById("msg").innerHTML =
+        "welcome you !";
+    }
+
+    function hideMessage() {
+        document.getElementById("msg").innerHTML = "";
+    }
+</script>
+
+</body>
+</html>

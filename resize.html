@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Window Size on Resize</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      height: 2000px;
+    }
+
+    #sizeBox {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #222;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Resize the browser window</h2>
+
+<div id="sizeBox"></div>
+
+<script>
+  function showWindowSize() {
+    let width = window.innerWidth;
+    let height = window.innerHeight;
+
+    document.getElementById("sizeBox").innerHTML =
+      "Width: " + width + "px<br>Height: " + height + "px";
+  }
+
+
+  showWindowSize();
+
+  
+  window.addEventListener("resize", showWindowSize);
+</script>
+
+</body>
+</html>

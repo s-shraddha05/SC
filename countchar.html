@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Count Characters</title>
+</head>
+<body>
+
+  <h2>Type something</h2>
+
+  <input type="text" id="textBox" onkeyup="countChars()" placeholder="Type here">
+
+  <p id="result">Characters count: 0</p>
+
+  <script>
+    function countChars() {
+      let text = document.getElementById("textBox").value;
+      let count = text.length;
+
+      document.getElementById("result").innerText =
+        "Characters count: " + count;
+    }
+  </script>
+
+</body>
+</html>

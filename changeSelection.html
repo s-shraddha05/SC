@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dropdown Alert</title>
+</head>
+<body>
+
+  <h2>Select your favorite language:</h2>
+
+  <select onchange="showAlert()">
+    <option value="">-- Select --</option>
+    <option value="C">C</option>
+    <option value="C++">C++</option>
+    <option value="Java">Java</option>
+    <option value="Python">Python</option>
+  </select>
+
+  <script>
+    function showAlert() {
+      alert("You changed the selection!");
+    }
+  </script>
+
+</body>
+</html>

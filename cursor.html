@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cursor Enter & Leave</title>
+</head>
+<body>
+
+  <h2>Move cursor in and out of the input box</h2>
+
+  <input type="text" 
+         onmouseenter="showMessage()" 
+         onmouseleave="hideMessage()" 
+         placeholder="Move cursor here">
+
+  <p id="msg"></p>
+
+  <script>
+    function showMessage() {
+      document.getElementById("msg").innerText = "Cursor entered the input field";
+    }
+
+    function hideMessage() {
+      document.getElementById("msg").innerText = "Cursor left the input field";
+    }
+  </script>
+
+</body>
+</html>
